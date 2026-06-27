@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui/index.js";
+
+/* App shell defaults (admin UI will override) */
+#app {
+  min-height: 100vh;
+}
